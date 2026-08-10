@@ -12,11 +12,11 @@ public class App
     public static void main(String[] args)
     {
 
-        System.out.println("Hello World Vamshi!");
+        System.out.println("Hello World Vamshi!");//Developer A changes (from Eclipse)
         
         
 
-        System.out.println("Hello World!");
+        System.out.println("Hello World!");//Developer B Changes (from git hub)
         System.out.println("Developer B changed something and pushed");
 
     }
